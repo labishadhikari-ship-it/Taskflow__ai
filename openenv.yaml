@@ -1,0 +1,6 @@
+name: taskflow-ai
+description: Simple AI task assistant environment
+tasks:
+  - easy
+  - medium
+  - hard
